@@ -1,4 +1,4 @@
-# EcoLearn SDG App
+# Grid.SDG App
 
 A Java object-oriented desktop application on **SDG 4: Quality Education**, built as a group
 project for TMF2954 Java Programming (UNIMAS, Semester 2, 2025/26). The Swing GUI is sized for
