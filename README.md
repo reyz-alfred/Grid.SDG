@@ -20,11 +20,8 @@ a smartphone-style screen but runs on a desktop.
 
 ## Team
 - Reynoldson (system and main class, tester)
-
 - Caleb (learning module) 
-
 - Fahdil (quiz module)
-
 - Joeshua (gamification)
 
 ## Run
