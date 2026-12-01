@@ -19,8 +19,13 @@ a smartphone-style screen but runs on a desktop.
 - **Custom exception:** `QuizException`, used for score saving and loading errors
 
 ## Team
-Reynoldson (system and main class, tester), Caleb (learning module), Fahdil (quiz module),
-Joeshua (gamification)
+- Reynoldson (system and main class, tester)
+
+- Caleb (learning module) 
+
+- Fahdil (quiz module)
+
+- Joeshua (gamification)
 
 ## Run
 Entry point: `sdgapp.MainSystem`
